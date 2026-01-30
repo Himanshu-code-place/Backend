@@ -1,0 +1,4 @@
+ek nodejs application ko setup krne keliye (npm init -y)
+server create krne ke liye (npm i express)
+yhe jo ho hum server.js file create kiya hai usme hum server ka code likhenge
+npx nodemon server.js  isko use krte hai kuki isse server apne aap hi restart hojta hai.
